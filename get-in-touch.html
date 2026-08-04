@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Sunshine Montessori Academy | Corona, CA</title>
+  <meta name="description" content="Contact Sunshine Montessori Academy in Corona, CA. Call (949) 326-6741 or email admin@sunshinemacademy.com. Send a message online." />
+  <meta name="author" content="Sunshine Montessori Academy" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://www.sunshinemacademy.com/get-in-touch" />
+  <link rel="icon" type="image/png" href="/logo.png" />
+  <meta name="theme-color" content="#0D2B4A" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sunshine Montessori Academy" />
+  <meta property="og:title" content="Get in Touch | Sunshine Montessori Academy" />
+  <meta property="og:description" content="We look forward to welcoming you into the Sunshine family." />
+  <meta property="og:image" content="https://www.sunshinemacademy.com/og-image.jpg" />
+  <meta property="og:url" content="https://www.sunshinemacademy.com/get-in-touch" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;0,900;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <a aria-label="Sunshine Montessori Academy home" class="logo" href="/">
+      <img src="logo.png" width="280" height="100" fetchpriority="high" decoding="async" alt="Sunshine Montessori Academy logo" />
+    </a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/services">Services</a></li>
+      <li><a href="/appointments">Appointments</a></li>
+      <li><a href="/faqs">FAQs</a></li>
+      <li><a class="active" href="/get-in-touch">Get in Touch</a></li>
+    </ul>
+    <a href="tel:+19493266741" class="nav-phone">(949) 326-6741</a>
+    <a class="nav-cta" href="/appointments">Enroll Now</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="/" onclick="toggleMenu()">Home</a>
+    <a href="/about" onclick="toggleMenu()">About</a>
+    <a href="/services" onclick="toggleMenu()">Services</a>
+    <a href="/appointments" onclick="toggleMenu()">Appointments</a>
+    <a href="/faqs" onclick="toggleMenu()">FAQs</a>
+    <a href="/get-in-touch" onclick="toggleMenu()">Get in Touch</a>
+    <a href="tel:+19493266741" onclick="toggleMenu()">(949) 326-6741</a>
+    <a class="mobile-cta" href="/appointments" onclick="toggleMenu()">Enroll Now</a>
+  </div>
+
+  <header class="page-hero">
+    <div class="page-hero-inner">
+      <p class="breadcrumb"><a href="/">Home</a><span>/</span>Get in Touch</p>
+      <p class="section-label">Contact Us</p>
+      <h1>A little hello from us</h1>
+      <p>We look forward to hearing from you and welcoming you into the Sunshine family!</p>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <div class="page-content-inner">
+      <div class="contact-grid reveal">
+
+        <div class="contact-info-card">
+          <h3>Reach us anytime</h3>
+          <p>Questions about enrollment, tutoring, or a tour? We’re happy to help.</p>
+          <div class="contact-detail">
+            <label>Phone</label>
+            <a href="tel:+19493266741">(949) 326-6741</a>
+          </div>
+          <div class="contact-detail">
+            <label>Email</label>
+            <a href="mailto:admin@sunshinemacademy.com">admin@sunshinemacademy.com</a>
+          </div>
+          <div class="contact-detail">
+            <label>Location</label>
+            <span>Sycamore Creek Neighborhood<br />Corona, CA</span>
+          </div>
+          <div class="contact-detail">
+            <label>Book online</label>
+            <a href="/appointments">Schedule an appointment →</a>
+          </div>
+        </div>
+
+        <div>
+          <form
+            class="booking-form"
+            name="contact"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            action="/get-in-touch/?success=1"
+          >
+            <input type="hidden" name="form-name" value="contact" />
+            <p style="display:none;">
+              <label>Don’t fill this out: <input name="bot-field" /></label>
+            </p>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your name *</label>
+                <input id="name" name="name" type="text" required autocomplete="name" placeholder="Full name" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@email.com" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(949) 000-0000" />
+              </div>
+              <div class="form-group">
+                <label for="interest">I’m interested in</label>
+                <select id="interest" name="interest">
+                  <option value="Tour / Enrollment">Tour / Enrollment</option>
+                  <option value="Montessori Childcare">Montessori Childcare</option>
+                  <option value="Tutoring">Tutoring</option>
+                  <option value="General Question">General Question</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="child-age">Child’s age (optional)</label>
+              <input id="child-age" name="child-age" type="text" placeholder="e.g. 3 years" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" required placeholder="Tell us a little about your family and what you’re looking for…"></textarea>
+            </div>
+
+            <p class="form-hint">We’ll reply to your email as soon as we can—usually within one business day.</p>
+            <button type="submit" class="form-submit">Send Message</button>
+          </form>
+
+          <div class="form-success" id="formSuccess" hidden>
+            <h3>Thank you!</h3>
+            <p>Your message is on its way. We’ll get back to you soon.</p>
+            <a href="/appointments" class="btn-primary" style="display:inline-flex; margin-top:12px;">Book an Appointment</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="logo.png" alt="" width="160" height="60" style="height:60px; width:auto; margin-bottom:12px;" />
+        <p>Sunshine Montessori Academy — nurturing childcare &amp; tutoring in Corona, CA.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/about">About</a>
+        <a href="/services">Services</a>
+        <a href="/appointments">Appointments</a>
+        <a href="/faqs">FAQs</a>
+        <a href="/get-in-touch">Get in Touch</a>
+      </div>
+      <div class="footer-contact">
+        <a href="tel:+19493266741">(949) 326-6741</a>
+        <a href="mailto:admin@sunshinemacademy.com">admin@sunshinemacademy.com</a>
+        <p>Sycamore Creek • Corona, CA</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span class="footer-year"></span> Sunshine Montessori Academy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    if (new URLSearchParams(window.location.search).get('success') === '1') {
+      const form = document.querySelector('.booking-form');
+      const success = document.getElementById('formSuccess');
+      if (form) form.hidden = true;
+      if (success) {
+        success.hidden = false;
+        success.classList.add('visible');
+        success.style.display = 'block';
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+*.log
+.netlify
+_cpr_*
+node_modules/
