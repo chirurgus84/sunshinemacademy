@@ -1,4 +1,4 @@
-// Sunshine Montessori Academy - shared site scripts
+// Sunshine Academy — shared site scripts
 
 document.querySelectorAll('.footer-year').forEach(el => {
   el.textContent = new Date().getFullYear();
@@ -6,9 +6,7 @@ document.querySelectorAll('.footer-year').forEach(el => {
 
 const navbar = document.getElementById('navbar');
 function updateNavScroll() {
-  if (navbar) {
-    navbar.classList.toggle('scrolled', window.scrollY > 18);
-  }
+  if (navbar) navbar.classList.toggle('scrolled', window.scrollY > 12);
 }
 window.addEventListener('scroll', updateNavScroll, { passive: true });
 updateNavScroll();
@@ -20,8 +18,8 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
     const target = document.querySelector(href);
     if (!target) return;
     e.preventDefault();
-    const offset = 110;
-    window.scrollTo({ top: target.offsetTop - offset, behavior: 'smooth' });
+    const offset = 88;
+    window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - offset, behavior: 'smooth' });
     closeMobileMenu();
   });
 });
@@ -31,13 +29,19 @@ const mobileMenu = document.getElementById('mobileMenu');
 
 function closeMobileMenu() {
   if (mobileMenu) mobileMenu.classList.remove('open');
-  if (hamburger) hamburger.classList.remove('open');
+  if (hamburger) {
+    hamburger.classList.remove('open');
+    hamburger.setAttribute('aria-label', 'Open menu');
+  }
 }
+
 function toggleMenu() {
   if (!mobileMenu || !hamburger) return;
   const isOpen = mobileMenu.classList.toggle('open');
   hamburger.classList.toggle('open', isOpen);
+  hamburger.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
 }
+
 document.addEventListener('click', e => {
   if (
     mobileMenu &&
@@ -49,29 +53,35 @@ document.addEventListener('click', e => {
     closeMobileMenu();
   }
 });
+
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') closeMobileMenu();
 });
 
 const reveals = document.querySelectorAll('.reveal');
 if (reveals.length && 'IntersectionObserver' in window) {
-  const revealObserver = new IntersectionObserver(
+  const observer = new IntersectionObserver(
     entries => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
-          setTimeout(() => entry.target.classList.add('visible'), 70);
-          revealObserver.unobserve(entry.target);
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
         }
       });
     },
-    { threshold: 0.1 }
+    { threshold: 0.12 }
   );
-  reveals.forEach(el => revealObserver.observe(el));
+  reveals.forEach(el => observer.observe(el));
 } else {
   reveals.forEach(el => el.classList.add('visible'));
 }
 
 function toggleFaq(el) {
   const item = el.parentElement;
-  if (item) item.classList.toggle('open');
+  if (!item) return;
+  const open = item.classList.contains('open');
+  item.parentElement.querySelectorAll('.faq-item.open').forEach(i => {
+    if (i !== item) i.classList.remove('open');
+  });
+  item.classList.toggle('open', !open);
 }

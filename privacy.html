@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | Sunshine Academy</title>
+  <meta name="description" content="Privacy policy for Sunshine Academy website and contact forms." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.sunshinemacademy.com/privacy" />
+  <link rel="icon" type="image/png" href="/logo.png" />
+  <meta name="theme-color" content="#16324A" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,700;0,800;1,500;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <a class="logo" href="/" aria-label="Sunshine Academy home">
+      <img src="logo.png" width="160" height="58" alt="Sunshine Academy logo" />
+      <span class="logo-text">
+        <strong>Sunshine Academy</strong>
+        <span>Tutoring · Corona, CA</span>
+      </span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/tutoring">Tutoring</a></li>
+      <li><a href="/daycare">Daycare</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/faqs">FAQs</a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="nav-phone" href="tel:+19493266741">(949) 326-6741</a>
+      <a class="btn btn-primary btn-sm" href="/contact#book">Book Consultation</a>
+      <button class="hamburger" onclick="toggleMenu()" aria-label="Open menu" type="button">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="/" onclick="toggleMenu()">Home</a>
+    <a href="/tutoring" onclick="toggleMenu()">Tutoring</a>
+    <a href="/daycare" onclick="toggleMenu()">Daycare</a>
+    <a href="/about" onclick="toggleMenu()">About</a>
+    <a href="/faqs" onclick="toggleMenu()">FAQs</a>
+    <a href="/contact" onclick="toggleMenu()">Contact</a>
+    <a class="mobile-cta" href="/contact#book" onclick="toggleMenu()">Book Consultation</a>
+  </div>
+
+  <header class="page-hero">
+    <div class="page-hero-inner">
+      <p class="breadcrumb"><a href="/">Home</a><span>/</span>Privacy</p>
+      <h1>Privacy Policy</h1>
+      <p class="sub">How Sunshine Academy handles information you share through this website.</p>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <div class="page-content-inner" style="max-width:720px;">
+      <div class="card stack-md" style="padding:32px;">
+        <p style="color:var(--muted);">Last updated: August 2026</p>
+        <h2 style="font-family:var(--display); font-size:1.35rem; color:var(--navy);">Information we collect</h2>
+        <p style="color:var(--muted);">
+          When you use our contact form or scheduling tools, you may provide your name, email address, phone number,
+          student grade, and message details. We use this information only to respond to your inquiry and provide tutoring-related services.
+        </p>
+        <h2 style="font-family:var(--display); font-size:1.35rem; color:var(--navy);">How we use information</h2>
+        <p style="color:var(--muted);">
+          We do not sell your personal information. Form submissions may be processed by our hosting provider (Netlify)
+          and scheduling provider (Acuity Scheduling) under their respective privacy practices.
+        </p>
+        <h2 style="font-family:var(--display); font-size:1.35rem; color:var(--navy);">Contact</h2>
+        <p style="color:var(--muted);">
+          Questions about this policy? Email
+          <a href="mailto:admin@sunshinemacademy.com" style="color:var(--orange-deep); font-weight:700;">admin@sunshinemacademy.com</a>
+          or call <a href="tel:+19493266741" style="color:var(--orange-deep); font-weight:700;">(949) 326-6741</a>.
+        </p>
+        <p style="color:var(--muted); font-size:0.9rem;">
+          This page is a simple website privacy notice and is not legal advice. You may expand it with counsel as needed.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="logo.png" alt="Sunshine Academy" width="140" height="52" />
+        <p>Sunshine Academy — personalized online math and language arts tutoring for elementary students (K–7).</p>
+        <p class="footer-note">Montessori daycare is currently paused while we focus on academic support.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="/tutoring">Tutoring</a>
+        <a href="/daycare">Daycare</a>
+        <a href="/about">About</a>
+        <a href="/faqs">FAQs</a>
+      </div>
+      <div class="footer-col">
+        <h4>Get started</h4>
+        <a href="/contact#book">Book consultation</a>
+        <a href="/contact">Contact</a>
+        <a href="/privacy">Privacy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+19493266741">(949) 326-6741</a>
+        <a href="mailto:admin@sunshinemacademy.com">admin@sunshinemacademy.com</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span class="footer-year"></span> Sunshine Academy. All rights reserved.</span>
+      <a href="/privacy">Privacy Policy</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,5 +1,11 @@
-/home              /               301
-/cart              /get-in-touch   301
-/contact           /get-in-touch   301
-/enroll            /appointments   301
-/schedule          /appointments   301
+/home                 /               301
+/services             /tutoring       301
+/appointments         /contact        301
+/get-in-touch         /contact        301
+/contact/             /contact        301
+/schedule             /contact#schedule 302
+/enroll               /contact        301
+/book                 /contact#book   302
+/cart                 /contact        301
+/montessori           /daycare        301
+/childcare            /daycare        301

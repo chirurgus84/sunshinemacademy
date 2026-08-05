@@ -29,21 +29,36 @@
   status = 301
 
 [[redirects]]
-  from = "/cart"
-  to = "/get-in-touch"
+  from = "/services"
+  to = "/tutoring"
   status = 301
 
 [[redirects]]
-  from = "/contact"
-  to = "/get-in-touch"
+  from = "/appointments"
+  to = "/contact"
+  status = 301
+
+[[redirects]]
+  from = "/get-in-touch"
+  to = "/contact"
+  status = 301
+
+[[redirects]]
+  from = "/montessori"
+  to = "/daycare"
+  status = 301
+
+[[redirects]]
+  from = "/childcare"
+  to = "/daycare"
   status = 301
 
 [[redirects]]
   from = "/enroll"
-  to = "/appointments"
+  to = "/contact"
   status = 301
 
 [[redirects]]
-  from = "/schedule"
-  to = "/appointments"
+  from = "/cart"
+  to = "/contact"
   status = 301
