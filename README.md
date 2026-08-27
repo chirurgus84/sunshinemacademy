@@ -24,7 +24,7 @@ Static multi-page site for **sunshinemacademy.com** — tutoring-first, with Mon
 
 - Mobile-first conversion design with sticky mobile CTAs
 - Netlify Forms (`name="contact"`)
-- Acuity Scheduling embed (`owner=14537778`)
+- Acuity Scheduling embed (`owner=32065110`, Sunshine Academy)
 - SEO metadata, Open Graph, LocalBusiness + Course schema
 - Redirects from legacy Squarespace/old paths
 
