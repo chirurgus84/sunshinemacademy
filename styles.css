@@ -1,3 +1,8 @@
+/* Self-hosted fonts (latin subset) */
+@font-face { font-family: 'Fraunces'; font-style: italic; font-weight: 500 700; font-display: swap; src: url('/fonts/fraunces-italic.woff2') format('woff2'); }
+@font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 500 800; font-display: swap; src: url('/fonts/fraunces-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 400 800; font-display: swap; src: url('/fonts/plus-jakarta-sans-normal.woff2') format('woff2'); }
+
 /* Sunshine Academy — tutoring-first brand system */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -969,7 +974,7 @@ footer {
   max-width: 280px;
   line-height: 1.5;
 }
-.footer-col h4 {
+.footer-col h3 {
   color: #fff;
   font-size: 0.85rem;
   letter-spacing: 0.04em;
@@ -994,10 +999,10 @@ footer {
   justify-content: space-between;
   gap: 10px;
   font-size: 0.82rem;
-  color: rgba(255,255,255,0.45);
+  color: rgba(255,255,255,0.75);
 }
 .footer-bottom a {
-  color: rgba(255,255,255,0.55);
+  color: rgba(255,255,255,0.85);
   text-decoration: none;
 }
 .footer-bottom a:hover { color: var(--sun); }
@@ -1122,3 +1127,9 @@ footer {
   .hero-ctas .btn,
   .page-hero-actions .btn { width: 100%; }
 }
+
+/* Related-pages + trial blocks */
+.related-links { display:flex; flex-wrap:wrap; gap:12px; margin-top:16px; }
+.related-links a { color: var(--orange-deep); font-weight:700; text-decoration:none; }
+.related-links a:hover { text-decoration:underline; }
+.footer-social a { display:block; }
